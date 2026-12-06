@@ -1,8 +1,8 @@
 :root {
-  --bg: #0b0d16;
-  --bg-elevated: #141726;
-  --card-bg: #1a1e30;
-  --border: #2a2f47;
+  --bg: #0b0a1f;
+  --bg-elevated: #191535;
+  --card-bg: #211a44;
+  --border: #352c66;
   --text: #f2f3f8;
   --text-dim: #9095b0;
   --accent: #7c5cff;
@@ -53,6 +53,23 @@ html, body {
 
 body {
   padding-bottom: var(--safe-bottom);
+  position: relative;
+}
+
+/* Degradados azul/morado de la temporada Infinite. Van en un pseudo-elemento
+   fijo para que el fondo no se corte al hacer scroll y para no pelearse con
+   el degradado propio del hero. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(90% 60% at 15% 0%, rgba(109,93,247,0.38), rgba(109,93,247,0) 60%),
+    radial-gradient(80% 55% at 90% 12%, rgba(0,153,255,0.28), rgba(0,153,255,0) 62%),
+    radial-gradient(85% 60% at 50% 100%, rgba(150,70,220,0.30), rgba(150,70,220,0) 65%),
+    linear-gradient(180deg, #120c2e 0%, #0d0b22 45%, #0b0a1f 100%);
 }
 
 /* ---------- Hero ---------- */
@@ -76,7 +93,7 @@ body {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("assets/img/hero-c7ms.webp");
+  background-image: url("assets/img/hero-c8s1.webp");
   background-size: cover;
   background-position: center center;
 }
@@ -88,10 +105,10 @@ body {
      abajo para que el formulario siga legible */
   background: linear-gradient(
     180deg,
-    rgba(6,7,12,0) 0%,
-    rgba(8,9,15,0.15) 45%,
-    rgba(11,13,22,0.85) 85%,
-    var(--bg) 100%
+    rgba(12,8,36,0) 0%,
+    rgba(12,9,34,0.15) 45%,
+    rgba(13,11,34,0.85) 85%,
+    #120c2e 100%
   );
 }
 

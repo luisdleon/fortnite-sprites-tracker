@@ -27,6 +27,7 @@ ORDEN_VARIANTES = {
     "C7S4": ["base", "gold", "cheatmaster", "hacker", "reaper", "tricktreat",
              "quack"],
     "C7MS": ["base", "jeweled", "cursed", "gold"],
+    "C8S1": ["base", "specialevent", "i"],
 }
 
 RUTA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data.js")

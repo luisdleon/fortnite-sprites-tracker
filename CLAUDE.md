@@ -31,7 +31,7 @@ https://fortnite.gg/sprites (atributos `data-season`, `data-rarity`,
    `data.js`: el chip en `index.html`, `SEASON_LABEL` en `app.js` y una
    entrada en `ORDEN_VARIANTES` de `tools/ordenar-data.py` (el script falla
    a propósito si falta). La clave sale de la etiqueta del sitio: "C7 MS" →
-   `C7MS`.
+   `C7MS`, "C8 S1" → `C8S1`.
 5. **Subir `?v=N`** en los cuatro enlaces de `index.html` cada vez que cambie
    `data.js`, `app.js` o `style.css`. Sin eso los navegadores sirven la
    versión vieja.

@@ -23,8 +23,15 @@
     tricktreat: "Trick or Treat",
     jeweled: "Fortune",
     cursed: "Cursed",
+    specialevent: "Special Event",
+    i: "Infinite",
   };
-  const SEASON_LABEL = { C7S3: "C7 S3", C7S4: "C7 S4", C7MS: "C7 MS" };
+  const SEASON_LABEL = {
+    C7S3: "C7 S3",
+    C7S4: "C7 S4",
+    C7MS: "C7 MS",
+    C8S1: "C8 S1",
+  };
   const RARITY_ORDER = ["MYTHIC", "LEGENDARY", "EPIC", "RARE", "SPECIAL"];
   const RARITY_LABEL_ES = {
     MYTHIC: "Mítico",
